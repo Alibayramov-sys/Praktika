@@ -1,1 +1,178 @@
-Salam Github
+using System;
+using System.ComponentModel.Design;
+
+class Program
+{
+    static void Main()
+    {
+        #region Task2
+        Console.Write("Adinizi daxil edin: ");
+        string ad = Console.ReadLine();
+
+        Console.Write("Soyadinizi daxil edin: ");
+        string soyad = Console.ReadLine();
+
+        Console.WriteLine("Salam " + ad + " " + soyad + ", seni gormeyime sad oldum");
+        #endregion
+
+        #region Task3
+        Console.Write("Dogum ilinizi daxil edin: ");
+        int dogumIli = int.Parse(Console.ReadLine());
+
+        int buIl = DateTime.Now.Year;
+
+        int yas = buIl - dogumIli;
+        Console.WriteLine("Sizin yasiniz: " + yas);
+        #endregion
+
+        #region Task4
+        Console.Write("Bir eded daxil edin: ");
+        int eded = int.Parse(Console.ReadLine());
+
+        if (eded > 0)
+        {
+            Console.WriteLine("Eded mubetdir");
+        }
+        else if (eded < 0)
+        {
+            Console.WriteLine("Eded menfidir");
+        }
+        else
+        {
+            Console.WriteLine("Eded  sifirdir");
+        }
+        #endregion
+
+        #region Task5
+        Console.Write("Bir eded daxil edin");
+        int reqem = int.Parse(Console.ReadLine());
+
+        if (reqem % 2 == 0)
+        {
+            Console.WriteLine("Eded cutdur");
+        }
+        else
+        {
+            Console.WriteLine("Eded tekdir");
+        }
+        #endregion
+
+        #region Task6
+        Console.Write("Imtahan balini daxil edin: ");
+        int bal = int.Parse(Console.ReadLine());
+
+        if (bal >= 90 && bal <= 100)
+        {
+            Console.WriteLine("Netice: A");
+        }
+        else if (bal >= 70 && bal <= 89)
+        {
+            Console.WriteLine("Netice B");
+        }
+        else if (bal >= 50 && bal <= 69)
+        {
+            Console.WriteLine("Netice C");
+        }
+        else
+        {
+            Console.WriteLine("Netice F");
+        }
+        #endregion
+
+        #region Task7
+        Console.Write("Birinci ededi daxil edin: ");          
+        double eded1 = double.Parse(Console.ReadLine());      
+
+        Console.Write("Ikinci ededi daxil edin: ");           
+        double eded2 = double.Parse(Console.ReadLine());      
+
+        Console.Write("Operator daxil edin (+, -, *, /): ");  
+        string op = Console.ReadLine();                       
+
+        if (op == "+")                                        
+        {
+            Console.WriteLine("Netice: " + (eded1 + eded2));  
+        }
+        else if (op == "-")                                   
+        {
+            Console.WriteLine("Netice: " + (eded1 - eded2));  
+        }
+        else if (op == "*")                                   
+        {
+            Console.WriteLine("Netice: " + (eded1 * eded2));  
+        }
+        else if (op == "/")                                   
+        {
+            if (eded2 == 0)                                   
+            {
+                Console.WriteLine("Sifira bolmek olmaz!");    
+            }
+            else
+            {
+                Console.WriteLine("Netice: " + (eded1 / eded2));  
+            }
+        }
+        else                                                  
+        {
+            Console.WriteLine("Yanlis operator!");
+        }
+        #endregion
+
+        #region Task8
+        for (int i = 1; i <= 100; i++)
+        {
+            Console.WriteLine(i);
+        }
+        #endregion
+
+        #region Task 9
+        Console.Write("Birinci ededi daxil edin: ");
+        int baslangic = int.Parse(Console.ReadLine());
+
+        Console.Write("ikinci ededi daxil edin: ");
+        int son = int.Parse(Console.ReadLine());
+
+        int cem = 0;
+        for (int j =baslangic; j <= son; j++)
+        {
+            cem = cem + j;
+        }
+
+        Console.WriteLine("Cem:" + cem);
+        #endregion
+
+        #region Task 10
+
+        Console.Write("Birinci ededi daxil edin");
+        int a = int.Parse(Console.ReadLine());
+
+        Console.Write("Ikinci ededi daxil edin");
+        int b = int.Parse(Console.ReadLine());
+        Console.Write("Ucuncu ededi daxil edin");
+        int c = int.Parse(Console.ReadLine());
+        int enBoyuk = a;
+
+        if (b > enBoyuk)
+        {
+            enBoyuk = b;
+        }
+
+        if (c > enBoyuk)
+        {
+            enBoyuk = c;
+        }
+        Console.WriteLine($"En bouk eded {enBoyuk}");
+        #endregion
+
+        #region
+        Console.Write("bir reqem daxil edin");
+        int sayi = int.Parse(Console.ReadLine());
+
+        for (int k = 1; k <= 10; k++)
+        {
+            Console.WriteLine($"{sayi} x {k} = {sayi * k}");
+        }
+        #endregion
+
+    }
+}   
